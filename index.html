@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- Latest Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Roboto";
+    }
+
+    .container {
+      width: 1200px;
+      margin-inline: auto;
+    }
+
+    header {
+      background-color: white;
+    }
+
+    .section1 {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .section1 h1 {
+      color: blueviolet;
+      padding-block: 10px;
+    }
+
+    .menu ul {
+      display: flex;
+      flex-direction: row;
+      margin: 20px;
+      list-style: none;
+    }
+
+    .menu ul li a {
+      padding: 20px;
+      color: black;
+      text-decoration: none;
+    }
+
+    .menu ul li a:hover {
+      color: orange;
+    }
+
+    .section_2 {
+      background-color: rgb(87, 87, 87);
+    }
+
+    .section2 {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: wrap;
+      align-items: center;
+      padding-block: 50px;
+      padding-inline: 50px;
+    }
+
+    .section2 h2 {
+      padding-block: 10px;
+      color: white;
+    }
+
+    .section2 p {
+      color: white;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    .section2 img {
+      max-width: 700px;
+    }
+
+    .section3 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      padding-block: 40px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 25px;
+    }
+
+    .card i {
+      color: orange;
+      font-size: 32px;
+      padding-bottom: 10px;
+    }
+
+    .card h3 {
+      padding-bottom: 10px;
+    }
+
+    .card p {
+      text-align: center;
+      opacity: 0.5;
+    }
+
+    .section_4 {
+      background-color: whitesmoke;
+    }
+
+    .section4 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      padding-block: 80px;
+    }
+
+    .section4 p {
+      opacity: 0.5;
+    }
+
+    .section4 .s4_left {
+      display: flex;
+      flex-direction: column;
+      padding-inline: 20px;
+    }
+
+    .s4_left h2 {
+      padding-block: 20px;
+    }
+
+    .s4_left p {
+      padding-bottom: 10px;
+    }
+
+    .section4 .s4_right img {
+      max-width: 450px;
+      border-radius: 10px;
+    }
+
+    .f1 {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 2%;
+    }
+
+    .f1 a {
+      background-color: orange;
+      color: white;
+      padding-inline: 10px;
+      padding-block: 10px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .f2 {
+      display: flex;
+      flex-direction: row;
+    }
+
+    .f2 a {
+      background-color: orange;
+      color: white;
+      padding-inline: 10px;
+      padding-block: 10px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .section5 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      padding-block: 80px;
+    }
+
+    .section5 p {
+      opacity: 0.5;
+    }
+
+    .section5 .s5_right {
+      display: flex;
+      flex-direction: column;
+      padding-inline: 20px;
+    }
+
+    .s5_right h2 {
+      padding-block: 20px;
+    }
+
+    .s5_right p {
+      padding-bottom: 10px;
+    }
+
+    .section5 .s5_left img {
+      max-width: 450px;
+      border-radius: 10px;
+    }
+
+    .f1 {
+      display: flex;
+      flex-direction: row;
+      margin-bottom: 2%;
+    }
+
+    .f1 a {
+      background-color: orange;
+      color: white;
+      padding-inline: 10px;
+      padding-block: 10px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .f2 {
+      display: flex;
+      flex-direction: row;
+    }
+
+    .f2 a {
+      background-color: orange;
+      color: white;
+      padding-inline: 10px;
+      padding-block: 10px;
+      border-radius: 50%;
+      margin-right: 10px;
+    }
+
+    .section_6 {
+      background-color: whitesmoke;
+    }
+
+    .section6 {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .section6 h2 {
+      text-align: center;
+      margin-block: 70px;
+    }
+
+    .pricearea {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    .pricecard {
+      margin-inline: 40px;
+    }
+
+    .pcardtop {
+      border-radius: 10px 10px 0 0;
+      text-align: center;
+      padding-inline: 100px;
+      padding-block: 20px;
+      background-color: sienna;
+      color: white;
+      line-height: 30px;
+    }
+
+    .pcardbottom {
+      background-color: white;
+      border-radius: 0 0 10px 10px;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      padding-inline: 80px;
+      padding-block: 20px;
+    }
+
+    .pcardbottom p {
+      opacity: 0.5;
+      margin-bottom: 40px;
+    }
+
+    .pcardbottom a {
+      font-weight: 700;
+      text-decoration: none;
+      color: orangered;
+      padding-inline: 20px;
+      padding-block: 5px;
+      border: 2px solid orangered;
+    }
+
+    .section7 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      margin-block: 80px;
+    }
+
+    .downleft {
+      display: flex;
+      flex-direction: column;
+      padding: 50px;
+    }
+
+    .downleft h2 {
+      margin-bottom: 20px;
+    }
+
+    .downleft p {
+      margin-bottom: 20px;
+      opacity: 0.5;
+    }
+
+    .downleft a {
+      padding-block: 10px;
+      color: white;
+      text-decoration: none;
+      text-align: center;
+      background-color: orangered;
+      margin-right: 180px;
+      font-weight: 700;
+    }
+
+    .downright img {
+      max-width: 600px;
+      border-radius: 10px;
+    }
+
+    .section_8 {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url(/landing/image/contact-bg.jpeg);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      padding-block: 100px;
+    }
+
+    .section8 {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+    }
+
+    .conleft {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      flex-wrap: wrap;
+      padding-right: 100px;
+      color: white;
+    }
+
+    .conleft h2 {
+      margin-bottom: 10px;
+    }
+
+    .conleft p {
+      margin-bottom: 20px;
+      opacity: 0.5;
+    }
+
+    .conleft .icon {
+      display: flex;
+      flex-direction: row;
+      align-items: baseline;
+      margin-bottom: 10px;
+    }
+
+    .icon a i {
+      background-color: orangered;
+      padding: 20px;
+      border-radius: 50%;
+      color: white;
+      margin-right: 10px;
+    }
+
+    .conright {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: stretch;
+    }
+
+    .nmail {
+      display: flex;
+      flex-direction: row;
+    }
+
+    .nmail input[placeholder="Name"] {
+      padding-block: 10px;
+      margin-right: 15px;
+      margin-bottom: 15px;
+    }
+
+    .nmail input[placeholder="Email"] {
+      padding-block: 10px;
+      margin-bottom: 15px;
+    }
+
+    .sub {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sub input[placeholder="Subject"] {
+      padding-block: 15px;
+      margin-bottom: 15px;
+    }
+
+    .sub input[placeholder="Message"] {
+      padding-block: 25px;
+      margin-bottom: 15px;
+    }
+
+    .sub a {
+      text-decoration: none;
+      background-color: orangered;
+      padding-inline: 50px;
+      padding-block: 10px;
+      text-align: center;
+      color: white;
+      font-weight: 700;
+    }
+
+    footer {
+      margin-block: 20px;
+    }
+
+    .section9 {
+      text-align: center;
+      opacity: 0.5;
+    }
+  </style>
+  <body>
+    <header>
+      <div class="container">
+        <div class="section1">
+          <h1>SIMPLE</h1>
+          <nav class="menu">
+            <ul>
+              <li><a href="">HOME</a></li>
+              <li><a href="">FEATURES</a></li>
+              <li><a href="">PRICING</a></li>
+              <li><a href="">DOWNLOAD</a></li>
+              <li><a href="">CONTACT</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <section class="section_2">
+      <div class="container">
+        <div class="section2">
+          <h2>SIMPLE Lannding Page</h2>
+          <p>A fully Responsive, Clean Design landing Page</p>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae rem
+            harum amet. Temporibus veniam perspiciatis iusto aliquid adipisci
+            maiores molestiae!
+          </p>
+
+          <img src="/landing/image/home-bg.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section_3">
+      <div class="container">
+        <div class="section3">
+          <div class="card">
+            <i class="fa-solid fa-laptop"></i>
+            <h3>RESPONSIVE LAYOUT</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Repellendus maiores consequuntur tenetur minus dolorem eveniet
+              beatae iste non illo nostrum!
+            </p>
+          </div>
+
+          <div class="card">
+            <i class="fa-brands fa-twitter"></i>
+            <h3>BOOTSTRAP 3.3.4</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Repellendus maiores consequuntur tenetur minus dolorem eveniet
+              beatae iste non illo nostrum!
+            </p>
+          </div>
+
+          <div class="card">
+            <i class="fa-regular fa-a"></i>
+            <h3>GOOGLE FONT</h3>
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Repellendus maiores consequuntur tenetur minus dolorem eveniet
+              beatae iste non illo nostrum!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section_4">
+      <div class="container">
+        <div class="section4">
+          <div class="s4_left">
+            <h2>OUR SOFTWARE FEATURES</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos
+              explicabo saepe ratione, alias quo asperiores aliquam vel ab
+              nostrum aspernatur eum temporibus
+            </p>
+
+            <div class="features">
+              <div class="f1">
+                <a href=""><i class="fa-regular fa-square"></i></a>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Soluta dolores vel praesentium.
+                </p>
+              </div>
+
+              <div class="f2">
+                <a href=""><i class="fa-solid fa-code"></i></a>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="s4_right">
+            <img src="/landing/image/home-bg.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section_5">
+      <div class="container">
+        <div class="section5">
+          <div class="s5_left">
+            <img src="/landing/image/desktop.jpeg" alt="" />
+          </div>
+
+          <div class="s5_right">
+            <h2>MORE OF YOUR SOFTWARE</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos
+              explicabo saepe ratione, alias quo asperiores aliquam vel ab
+              nostrum aspernatur eum temporibus
+            </p>
+
+            <div class="features">
+              <div class="f1">
+                <a href=""><i class="fa-regular fa-square"></i></a>
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Soluta dolores vel praesentium.
+                </p>
+              </div>
+
+              <div class="f2">
+                <a href=""><i class="fa-solid fa-code"></i></a>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section_6">
+      <div class="container">
+        <div class="section6">
+          <h2>OUR PRICING</h2>
+
+          <div class="pricearea">
+            <div class="pricecard">
+              <div class="pcardtop">
+                <h5>STANDARD</h5>
+                <h5>$4</h5>
+                <p>monthly</p>
+              </div>
+
+              <div class="pcardbottom">
+                <p>6 GB SPACE</p>
+                <p>600 BG BANDWIDTH</p>
+                <p>60 MORE THEMES</p>
+                <p>LIFETIME SUPPORT</p>
+                <a href="">SIGN UP</a>
+              </div>
+            </div>
+
+            <div class="pricecard">
+              <div class="pcardtop">
+                <h5>PREMIUM</h5>
+                <h5>$10</h5>
+                <p>monthly</p>
+              </div>
+
+              <div class="pcardbottom">
+                <p>15 GB SPACE</p>
+                <p>1500 BG BANDWIDTH</p>
+                <p>150 MORE THEMES</p>
+                <p>LIFETIME SUPPORT</p>
+                <a href="">SIGN UP</a>
+              </div>
+            </div>
+
+            <div class="pricecard">
+              <div class="pcardtop">
+                <h5>PROFESSIONAL</h5>
+                <h5>$80</h5>
+                <p>monthly</p>
+              </div>
+
+              <div class="pcardbottom">
+                <p>35 GB SPACE</p>
+                <p>3500 BG BANDWIDTH</p>
+                <p>350 MORE THEMES</p>
+                <p>LIFETIME SUPPORT</p>
+                <a href="">SIGN UP</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section_7">
+      <div class="container">
+        <div class="section7">
+          <div class="downleft">
+            <h2>DOWNLOAD NOW</h2>
+            <p>Download this theme from GitHub or Fork this Repo</p>
+            <a href=""><i class="fa-solid fa-download"></i> DOWNLOAD</a>
+          </div>
+
+          <div class="downright">
+            <img src="image/landing/software.jpeg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section_8">
+      <div class="container">
+        <div class="section8">
+          <div class="conleft">
+            <h2>CONTACT US</h2>
+            <p>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Eum
+              nobis laboriosam accusantium aspernatur necessitatibus, deserunt
+              earum cum doloribus eaque explicabo.
+            </p>
+
+            <div class="icon">
+              <a href=""><i class="fa-solid fa-location-dot"></i></a>
+              <p>123 State ST,Maine,United States</p>
+            </div>
+
+            <div class="icon">
+              <a href=""><i class="fa-solid fa-phone"></i></a>
+              <p>123-123-1234 or 123-321-3212</p>
+            </div>
+
+            <div class="icon">
+              <a href=""><i class="fa-regular fa-envelope"></i></a>
+              <p>mail@company.com</p>
+            </div>
+          </div>
+
+          <div class="conright">
+            <div class="nmail">
+              <input type="text" placeholder="Name" />
+              <input type="email" placeholder="Email" />
+            </div>
+            <div class="sub">
+              <input type="text" placeholder="Subject" />
+              <input type="text" placeholder="Message" />
+              <a href="">SEND</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="section9">
+          <p>Copyright © 2084 Your Company Name</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
